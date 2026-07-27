@@ -1,0 +1,10 @@
+# Dependencias del Generador de Mapas Topográficos 3D del Ecuador
+# Instalar con:  pip install -r requirements.txt
+# (Tkinter viene con el instalador oficial de Python; en Linux: sudo apt install python3-tk)
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+rasterio==1.5.0
+geopandas==1.1.4
+shapely==2.1.2
+numpy-stl==4.0.0
